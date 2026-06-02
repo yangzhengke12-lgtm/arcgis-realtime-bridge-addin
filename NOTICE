@@ -1,0 +1,12 @@
+ArcGIS Realtime Bridge Add-in
+
+This project can optionally work together with ArcGIS Pro Bridge MCP Server:
+
+https://github.com/Sangwxx/ArcGIS-Pro-Bridge-MCP-Server
+
+That project is MIT licensed. This repository does not vendor or redistribute
+its source code. The optional MCP workflow included here reads the JSON state
+exported by this Add-in and can be executed from an ArcPy-capable MCP server.
+
+ArcGIS Pro and ArcPy are products of Esri. This project is not affiliated with
+or endorsed by Esri.

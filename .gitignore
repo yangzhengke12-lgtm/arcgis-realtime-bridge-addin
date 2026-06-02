@@ -1,0 +1,29 @@
+# Build outputs
+bin/
+obj/
+*.user
+*.suo
+*.pdb
+*.dll
+*.deps.json
+*.esriAddinX
+
+# Runtime state
+state/
+arcgis_current_state.json
+mcp_linked_result.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE
+.vs/
+.idea/
+.vscode/
+
+# OS
+Thumbs.db
+Desktop.ini
